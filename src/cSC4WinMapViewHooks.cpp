@@ -215,7 +215,7 @@ namespace
 	{
 		cRZAutoRefCount<cIGZString> text;
 
-		if (StringResourceManager::GetLocalizedString(StringResourceKey(ButtonTextGroup, CaptionBase + viewMode), text.AsPPObj())
+		if (StringResourceManager::GetLocalizedString(StringResourceKey(ButtonTextGroup, CaptionBase + viewMode), text)
 			&& text && text->Strlen() > 0)
 		{
 			caption.Copy(*text);
