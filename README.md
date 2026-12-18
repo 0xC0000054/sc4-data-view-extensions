@@ -135,6 +135,7 @@ The Parks Aura, Landmarks Aura and Transient Aura data panels are based on the [
 ## Prerequisites
 
 * Visual Studio 2022
+* `git submodule update --init`
 
 ## Building the plugin
 
