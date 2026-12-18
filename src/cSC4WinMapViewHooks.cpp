@@ -423,7 +423,7 @@ namespace
 
 				const int32_t page = item.row / PageRows + 1;
 				placedButtons.push_back({ buttonID, page });
-				pageCount = std::max(pageCount, page);
+				pageCount = (std::max)(pageCount, page);
 				placed++;
 			}
 			else if (buttonID < CustomButtonBase)
@@ -431,7 +431,7 @@ namespace
 				// A Maxis button whose data view has no cell (overridden by another mod): it stays on page 1, where
 				// the UI has it.
 				placedButtons.push_back({ buttonID, 1 });
-				pageCount = std::max(pageCount, 1);
+				pageCount = (std::max)(pageCount, 1);
 				kept++;
 				Logger::GetInstance().WriteLineFormatted(
 					LogLevel::Error,
@@ -787,9 +787,9 @@ namespace
 	{
 		// Change the original value 0x11 in the three calls that check one radio button and uncheck the others
 		// (OnViewModeButtonSelected and the Desirability and Traffic buttons, which select their last sub view).
-		Patcher::OverwriteMemoryUint32(0x7A0F3D, RadioButtonCount);
-		Patcher::OverwriteMemoryUint32(0x7A57DF, RadioButtonCount);
-		Patcher::OverwriteMemoryUint32(0x7A5879, RadioButtonCount);
+		Patcher::OverwriteMemory(0x7A0F3D, RadioButtonCount);
+		Patcher::OverwriteMemory(0x7A57DF, RadioButtonCount);
+		Patcher::OverwriteMemory(0x7A5879, RadioButtonCount);
 	}
 
 	void InstallSetDataViewHooks()

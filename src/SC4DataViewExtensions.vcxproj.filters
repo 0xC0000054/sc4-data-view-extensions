@@ -25,11 +25,14 @@
     <Filter Include="Source Files\Occupant Highlight Filters">
       <UniqueIdentifier>{34a5bed1-816a-43b5-90ae-223272fda3ba}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\sc4-dll-utilities">
+      <UniqueIdentifier>{d3a378d1-1f4c-4f32-92de-6cc6c7a2dff0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\sc4-dll-utilities">
+      <UniqueIdentifier>{b8c5f689-d651-4565-9d21-042339c629cd}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Logger.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="version.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -45,19 +48,7 @@
     <ClInclude Include="..\vendor\gzcom-dll\include\cISC4ZoneManager.h">
       <Filter>Header Files\GZCOM</Filter>
     </ClInclude>
-    <ClInclude Include="SC4VersionDetection.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FileSystem.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Patcher.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="cSC4WinMapViewHooks.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="DebugUtil.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="GlobalPointers.h">
@@ -75,11 +66,23 @@
     <ClInclude Include="occupant-highlight-filters\LandmarkEffectFilter.h">
       <Filter>Header Files\Occupant Highlight Filters</Filter>
     </ClInclude>
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\DebugUtil.h">
+      <Filter>Header Files\sc4-dll-utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\FileSystem.h">
+      <Filter>Header Files\sc4-dll-utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\Logger.h">
+      <Filter>Header Files\sc4-dll-utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\Patcher.h">
+      <Filter>Header Files\sc4-dll-utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\SC4VersionDetection.h">
+      <Filter>Header Files\sc4-dll-utilities</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Logger.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="..\vendor\gzcom-dll\src\cRZCOMDllDirector.cpp">
       <Filter>Source Files\GZCOM</Filter>
     </ClCompile>
@@ -89,22 +92,10 @@
     <ClCompile Include="..\vendor\gzcom-dll\src\StringResourceManager.cpp">
       <Filter>Source Files\GZCOM</Filter>
     </ClCompile>
-    <ClCompile Include="SC4VersionDetection.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FileSystem.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Patcher.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="DataViewExtensionsDllDirector.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="cSC4WinMapViewHooks.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="DebugUtil.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="DataViewHighlightManager.cpp">
@@ -121,6 +112,27 @@
     </ClCompile>
     <ClCompile Include="occupant-highlight-filters\LandmarkEffectFilter.cpp">
       <Filter>Source Files\Occupant Highlight Filters</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\DebugUtil.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\FileSystem.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Logger.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Patcher.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\SC4VersionDetection.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\StringConversion.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Utf8TextOFStream.cpp">
+      <Filter>Source Files\sc4-dll-utilities</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

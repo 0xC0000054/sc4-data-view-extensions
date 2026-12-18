@@ -14,18 +14,18 @@
     <ClInclude Include="..\vendor\gzcom-dll\include\cIGZFrameWork.h" />
     <ClInclude Include="..\vendor\gzcom-dll\include\cISC4ZoneManager.h" />
     <ClInclude Include="..\vendor\gzcom-dll\include\cRZCOMDllDirector.h" />
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\DebugUtil.h" />
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\FileSystem.h" />
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\Logger.h" />
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\Patcher.h" />
+    <ClInclude Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\include\SC4VersionDetection.h" />
     <ClInclude Include="cSC4WinMapViewHooks.h" />
-    <ClInclude Include="DebugUtil.h" />
-    <ClInclude Include="FileSystem.h" />
     <ClInclude Include="GlobalPointers.h" />
-    <ClInclude Include="Logger.h" />
     <ClInclude Include="DataViewHighlightManager.h" />
     <ClInclude Include="occupant-highlight-filters\IOccupantHighlightFilter.h" />
     <ClInclude Include="occupant-highlight-filters\LandmarkEffectFilter.h" />
     <ClInclude Include="occupant-highlight-filters\ParkEffectFilter.h" />
-    <ClInclude Include="Patcher.h" />
     <ClInclude Include="resource.h" />
-    <ClInclude Include="SC4VersionDetection.h" />
     <ClInclude Include="version.h" />
   </ItemGroup>
   <ItemGroup>
@@ -34,16 +34,18 @@
     <ClCompile Include="..\vendor\gzcom-dll\src\cRZCOMDllDirector.cpp" />
     <ClCompile Include="..\vendor\gzcom-dll\src\cSC4BaseOccupantFilter.cpp" />
     <ClCompile Include="..\vendor\gzcom-dll\src\StringResourceManager.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\DebugUtil.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\FileSystem.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Logger.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Patcher.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\SC4VersionDetection.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\StringConversion.cpp" />
+    <ClCompile Include="..\vendor\sc4-dll-utilities\sc4-dll-utilities\src\Utf8TextOFStream.cpp" />
     <ClCompile Include="cSC4WinMapViewHooks.cpp" />
     <ClCompile Include="DataViewExtensionsDllDirector.cpp" />
-    <ClCompile Include="DebugUtil.cpp" />
-    <ClCompile Include="FileSystem.cpp" />
-    <ClCompile Include="Logger.cpp" />
     <ClCompile Include="DataViewHighlightManager.cpp" />
     <ClCompile Include="occupant-highlight-filters\LandmarkEffectFilter.cpp" />
     <ClCompile Include="occupant-highlight-filters\ParkEffectFilter.cpp" />
-    <ClCompile Include="Patcher.cpp" />
-    <ClCompile Include="SC4VersionDetection.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="version.rc" />
@@ -97,7 +99,7 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>
       </PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>..\vendor\gzcom-dll\include;..\vendor\wil\include;.\;.\occupant-highlight-filters</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\vendor\gzcom-dll\include;..\vendor\wil\include;..\vendor\sc4-dll-utilities\sc4-dll-utilities\include;.\;.\occupant-highlight-filters</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
     </ClCompile>
@@ -122,7 +124,7 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>
       </PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>..\vendor\gzcom-dll\include;..\vendor\wil\include;.\;.\occupant-highlight-filters</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\vendor\gzcom-dll\include;..\vendor\wil\include;..\vendor\sc4-dll-utilities\sc4-dll-utilities\include;.\;.\occupant-highlight-filters</AdditionalIncludeDirectories>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>

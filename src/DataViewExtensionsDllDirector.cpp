@@ -47,7 +47,7 @@ public:
 	DataViewExtensionsDllDirector()
 	{
 		Logger& logger = Logger::GetInstance();
-		logger.Init(FileSystem::GetLogFilePath(), LogLevel::Error);
+		logger.Init(FileSystem::GetDllLogFilePath(), LogLevel::Error);
 		logger.WriteLogFileHeader("SC4DataViewExtensions v" PLUGIN_VERSION_STR);
 	}
 

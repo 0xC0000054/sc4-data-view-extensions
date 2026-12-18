@@ -124,6 +124,7 @@ See [LICENSE.txt](LICENSE.txt) for more information.
 [gzcom-dll](https://github.com/nsgomez/gzcom-dll/tree/master) Located in the vendor folder, MIT License.    
 [Windows Implementation Library](https://github.com/microsoft/wil) Headers located in the vendor/wil folder (no vcpkg needed), MIT License.    
 [SC4Fix](https://github.com/nsgomez/sc4fix) - MIT License    
+[sc4-dll-utilities](https://github.com/0xC0000054/sc4-dll-utilities) - LGPL 2.1 or later License.    
 
 ## Mod Credits
 
